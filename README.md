@@ -84,6 +84,25 @@ Cek tipe data dan lint sebelum commit:
 npx tsc --noEmit
 npx expo lint
 ```
+## Screenshot Aplikasi
+
+# Menu Awal
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-01 at 17 36 16" src="https://github.com/user-attachments/assets/a23d7113-4ca3-425b-b84e-ce1f55372db2" />
+
+# Create
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-01 at 17 36 12 (1)" src="https://github.com/user-attachments/assets/c963c41b-7829-4653-a3a0-08a01be47c35" />
+
+# Read
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-01 at 17 36 12 (2)" src="https://github.com/user-attachments/assets/fadb6c1d-f3f3-4c15-b440-f054de7c4421" />
+
+# Update
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-01 at 17 36 13" src="https://github.com/user-attachments/assets/bcd31aa5-590c-4af8-9cf9-2ee489e500cd" />
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-01 at 17 36 14" src="https://github.com/user-attachments/assets/531ef65d-a99e-46b5-8ebb-6a9425aa9b42" />
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-01 at 17 36 14 (1)" src="https://github.com/user-attachments/assets/c37e0e7d-0107-42b8-b75a-bd73c07787ad" />
+
+# Delete
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-01 at 17 36 15" src="https://github.com/user-attachments/assets/65ce7acc-3768-4491-a7a7-86046fef746a" />
+<img width="576" height="1280" alt="WhatsApp Image 2026-12-01 at 17 36 12" src="https://github.com/user-attachments/assets/5d0e149c-06db-4052-8912-0bc8ed94c064" />
 
 ## Penulis
 
